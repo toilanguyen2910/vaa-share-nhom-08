@@ -24,7 +24,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $danh_muc_id = (int) ($_POST['danh_muc_id'] ?? 0);
     $dia_diem_id = (int) ($_POST['dia_diem_id'] ?? 0);
     $hinh_thuc   = trim($_POST['hinh_thuc'] ?? 'Tang mien phi');
-    $gia         = ($hinh_thuc === 'Tang mien phi') ? 0 : (int) ($_POST['gia'] ?? 0);
+    $gia         = 0;
     $tinh_trang  = trim($_POST['tinh_trang'] ?? 'Còn tốt');
     $mo_ta       = trim($_POST['mo_ta'] ?? '');
 
@@ -37,9 +37,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
     if ($dia_diem_id <= 0) {
         $errors[] = 'Vui lòng chọn cơ sở bàn giao hẹn gặp tại trường.';
-    }
-    if ($hinh_thuc === 'Thanh ly' && $gia <= 0) {
-        $errors[] = 'Vui lòng nhập giá thanh lý hợp lệ (lớn hơn 0đ).';
     }
     if (empty($mo_ta)) {
         $errors[] = 'Vui lòng nhập vài dòng mô tả tình trạng đồ dùng.';
@@ -152,20 +149,13 @@ require_once __DIR__ . '/includes/header.php';
         </div>
       </div>
 
-      <!-- 3. Hình thức & Giá -->
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
-        <div class="form-group">
-          <label>Hình thức chia sẻ: <span style="color:red;">*</span></label>
-          <select name="hinh_thuc" id="hinhThucSelect" class="form-control" onchange="togglePriceInput()">
-            <option value="Tang mien phi">🎁 Tặng miễn phí (0đ)</option>
-            <option value="Thanh ly">🏷️ Thanh lý / Bán lại giá rẻ</option>
-          </select>
-        </div>
-
-        <div class="form-group" id="priceGroup" style="display:none;">
-          <label>Giá bán (VNĐ): <span style="color:red;">*</span></label>
-          <input type="number" name="gia" id="giaInput" class="form-control" placeholder="Ví dụ: 50000" min="1000" step="1000">
-        </div>
+      <!-- 3. Hình thức chia sẻ -->
+      <div class="form-group">
+        <label>Hình thức chia sẻ: <span style="color:red;">*</span></label>
+        <select name="hinh_thuc" id="hinhThucSelect" class="form-control">
+          <option value="Tang mien phi">🎁 Tặng miễn phí (0đ)</option>
+          <option value="Thanh ly">🔄 Trao đổi đồ dùng / giáo trình</option>
+        </select>
       </div>
 
       <!-- 4. Tình trạng đồ dùng -->

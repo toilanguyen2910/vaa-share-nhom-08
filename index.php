@@ -24,7 +24,7 @@ $freeItems = get_items(['hinh_thuc' => 'Tang mien phi'], 4);
 <section class="hero">
   <div class="container">
     <h1>CÙNG CHIA SẺ — TIẾT KIỆM CHO SINH VIÊN VAA</h1>
-    <p>Nền tảng trao đổi giáo trình Hàng không, thanh lý đồng phục, dụng cụ học tập và đồ phòng trọ nội bộ tại CS1 Phú Nhuận & CS2 Tân Bình.</p>
+    <p>Nền tảng trao đổi giáo trình Hàng không, tặng đồng phục, dụng cụ học tập và đồ phòng trọ nội bộ tại CS1 Phú Nhuận & CS2 Tân Bình.</p>
 
     <!-- FORM TÌM KIẾM NHANH TRÊN HERO BANNER -->
     <form action="<?php echo BASE_URL; ?>/listing.php" method="GET" class="hero-search-box">
@@ -154,7 +154,7 @@ $freeItems = get_items(['hinh_thuc' => 'Tang mien phi'], 4);
       <div style="background:#fff; padding:24px; border-radius:12px; border:1px solid var(--vaa-border);">
         <div style="font-size:2.5rem; margin-bottom:10px;">📸</div>
         <h3 style="margin-bottom:8px;">1. Đăng tin đồ dùng</h3>
-        <p style="color:#64748b; font-size:0.9rem;">Chụp ảnh sách hoặc đồ dùng, chọn hình thức tặng 0đ hoặc thanh lý giá rẻ sinh viên.</p>
+        <p style="color:#64748b; font-size:0.9rem;">Chụp ảnh sách hoặc đồ dùng, chọn hình thức tặng miễn phí 0đ hoặc trao đổi với sinh viên khác.</p>
       </div>
       <div style="background:#fff; padding:24px; border-radius:12px; border:1px solid var(--vaa-border);">
         <div style="font-size:2.5rem; margin-bottom:10px;">🤝</div>

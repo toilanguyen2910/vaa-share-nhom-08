@@ -79,7 +79,7 @@ $campuses   = get_campuses();
           <select name="hinh_thuc" class="form-control">
             <option value="">-- Tất cả hình thức --</option>
             <option value="Tang mien phi" <?php echo $hinhThuc === 'Tang mien phi' ? 'selected' : ''; ?>>Tặng miễn phí (0đ)</option>
-            <option value="Thanh ly" <?php echo $hinhThuc === 'Thanh ly' ? 'selected' : ''; ?>>Thanh lý / Bán lại</option>
+            <option value="Thanh ly" <?php echo $hinhThuc === 'Thanh ly' ? 'selected' : ''; ?>>Trao đổi đồ dùng</option>
           </select>
         </div>
 
